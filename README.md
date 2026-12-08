@@ -84,20 +84,23 @@ I'm a self-directed learner with a hands-on mindset, continuously developing my 
 
 </div>
 
-## Selected work
+## Selected engineering projects
 
-A selection of products and initiatives spanning software engineering, applied AI and digital business.
+A curated portfolio focused on complex software products at the intersection of AI, specialized industries and intelligent systems.
 
-| Project | Domain | Product focus |
-| :--- | :--- | :--- |
-| **Juriscan** | LegalTech | AI-assisted legal workflows, jurimetrics and decision-support tools for legal professionals |
-| **App Scheibell** | HealthTech | Cross-platform post-operative management, operational workflows and patient monitoring |
-| **[PenseMed](https://github.com/vgsexex001/pensemed-website)** | Health & Commerce | Digital catalog and product discovery for medical equipment |
-| **[Cataliad](https://github.com/vgsexex001/site-cataliad-english)** | Digital Business | Technology, performance marketing and automation-oriented digital experiences |
+### Juriscan — Legal intelligence platform
 
-Additional initiatives include educational planning software powered by AI and tools for data-driven prospecting and operational management.
+AI-assisted legal workflows, jurimetrics and decision-support tools for legal professionals.
 
-> Some projects are maintained in private repositories. The public repositories linked above are selected examples of my work.
+### App Scheibell — Cross-platform HealthTech
+
+A clinical management system focused on post-operative workflows and patient monitoring across web and mobile.
+
+### AI-powered educational planning
+
+Intelligent educational planning software that brings applied AI into a specialized, real-world domain.
+
+> Portfolio highlights are selected for engineering complexity and real-world application.
 
 ## How I think & work
 
